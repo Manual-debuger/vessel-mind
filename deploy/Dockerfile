@@ -14,7 +14,7 @@
 #                and the reranker model
 #   runtime      the app; it starts with a complete index and embeds nothing
 
-FROM node:26.12.0-trixie-slim@sha256:e556a144463cc8dc53afe8de6d2fa0db5c132fd39ffa232c17641bd40df2bf11 AS notion-mcp
+FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS notion-mcp
 WORKDIR /build/deploy/notion-mcp
 COPY deploy/notion-mcp/package.json deploy/notion-mcp/package-lock.json ./
 # Exactly the versions in the committed lockfile; no install scripts run.
